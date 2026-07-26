@@ -1,0 +1,20 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Python Bytecode and Cache
+__pycache__/
+*.pyc
+
+# Environment and Secrets
+.env
+
+# Editor Configurations
+.vscode/
+.idea/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+housing_agent.py
